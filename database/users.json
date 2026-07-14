@@ -1,0 +1,18 @@
+{
+    "users": [
+        {
+            "id": "4e5f59a1-5d5a-44f0-aeec-dc8508cac2ff",
+            "fullname": "Test Student",
+            "email": "test@campus.edu",
+            "password": "$2b$12$3UE3toXOJph0JSMvKFktIujg6C77NAnhTaclmwjYLUQqwaWvH30cS",
+            "created_at": "2026-07-14T09:17:44.399527Z"
+        },
+        {
+            "id": "5e591c93-5555-4ad1-8287-057d71fb2af0",
+            "fullname": "lucky",
+            "email": "l@gmail.com",
+            "password": "$2b$12$WC2k6dqt9DcviBT56ghx3eVw/Antbkm0bPLVpa7zi.Vg0H4EeG5AG",
+            "created_at": "2026-07-14T09:26:25.137058Z"
+        }
+    ]
+}

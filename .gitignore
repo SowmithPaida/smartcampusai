@@ -1,0 +1,19 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Python files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Streamlit files
+.streamlit/config.toml
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
